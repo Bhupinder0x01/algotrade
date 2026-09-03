@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlgoTrade — Code. Analyze. Trade. Profit.</title>
+    <meta name="description" content="AlgoTrade is a premium algorithmic crypto trading platform. Track live prices, manage your portfolio, and trade assets securely." />
+    <meta name="theme-color" content="#0b0f17" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="AlgoTrade — Crypto Trading Platform" />
+    <meta property="og:description" content="Track live prices, manage your portfolio, and trade crypto assets." />
+    <meta property="og:type" content="website" />
+
+    <!-- Preconnect for external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://api.coingecko.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Critical CSS: prevent flash of unstyled content */
+      body { background: #0b0f17; color: #f4f6fb; margin: 0; }
+      .route-loading { display: flex; align-items: center; justify-content: center; min-height: 100vh; gap: 12px; }
+      .spinner { width: 24px; height: 24px; border: 2.5px solid rgba(255,255,255,0.1); border-top-color: #4f7cff; border-radius: 50%; animation: spin 0.7s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    </style>
+  </head>
+  <body>
+   
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
