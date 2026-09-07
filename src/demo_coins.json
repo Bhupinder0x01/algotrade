@@ -1,0 +1,34 @@
+{
+  "version": "2.3.1",
+  "generated_at": "2026-09-07T12:00:00+05:30",
+  "base_currency": "USD",
+  "coins": [
+    {
+      "id": "bitcoin",
+      "symbol": "btc",
+      "name": "Bitcoin",
+      "price_usd": 62038.9,
+      "change_24h_pct": -9,
+      "market_cap_usd": 1077669000000,
+      "volume_24h_usd": 23891000000
+    },
+    {
+      "id": "ethereum",
+      "symbol": "eth",
+      "name": "Ethereum",
+      "price_usd": 2396.59,
+      "change_24h_pct": -9,
+      "market_cap_usd": 276597000000,
+      "volume_24h_usd": 7394000000
+    },
+    {
+      "id": "solana",
+      "symbol": "sol",
+      "name": "Solana",
+      "price_usd": 145.53,
+      "change_24h_pct": -7,
+      "market_cap_usd": 71237000000,
+      "volume_24h_usd": 3543000000
+    }
+  ]
+}
