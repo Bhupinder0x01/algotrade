@@ -1,34 +1,34 @@
 {
-  "version": "2.3.42",
-  "generated_at": "2026-12-12T15:22:00+05:30",
+  "version": "2.3.43",
+  "generated_at": "2026-12-12T20:36:00+05:30",
   "base_currency": "USD",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "btc",
       "name": "Bitcoin",
-      "price_usd": 57861.38,
-      "change_24h_pct": -7,
-      "market_cap_usd": 1067844156135,
-      "volume_24h_usd": 28591814494
+      "price_usd": 56207.03,
+      "change_24h_pct": 8,
+      "market_cap_usd": 1089451733565,
+      "volume_24h_usd": 19922230668
     },
     {
       "id": "ethereum",
       "symbol": "eth",
       "name": "Ethereum",
-      "price_usd": 3113.74,
-      "change_24h_pct": 1,
-      "market_cap_usd": 272914965704,
-      "volume_24h_usd": 11624406138
+      "price_usd": 2861.88,
+      "change_24h_pct": -3,
+      "market_cap_usd": 265563875414,
+      "volume_24h_usd": 7073262825
     },
     {
       "id": "solana",
       "symbol": "sol",
       "name": "Solana",
-      "price_usd": 121.21,
-      "change_24h_pct": -4,
-      "market_cap_usd": 76097896920,
-      "volume_24h_usd": 2375847815
+      "price_usd": 120.98,
+      "change_24h_pct": -7,
+      "market_cap_usd": 79896966387,
+      "volume_24h_usd": 4322659956
     }
   ]
 }
