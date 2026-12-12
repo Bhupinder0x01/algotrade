@@ -1,0 +1,31 @@
+Method 1 — Built-in Viewer (best for the viva, I made it for you)
+bash
+Copy
+node server/show.js            # table list
+node server/show.js tx         # transaction ledger + balance audit
+node server/show.js pnl        # per-asset P&L (SQL GROUP BY)
+node server/show.js daily      # daily flow
+node server/show.js sources    # manual vs algo split
+node server/show.js backtests  # saved backtests ranked by Sharpe
+node server/show.js runs       # algo sessions + equity curves
+node server/show.js schema     # all CREATE TABLE statements
+node server/show.js sql "SELECT ..."   # run any live query
+Sample output from node server/show.js tx:
+
+Copy
+=== Transaction ledger ===
+id  type  coin      qty         inr        via     at
+--  ----  --------  ----------  ---------  ------  -------------------
+1   upi   INR       0.00000000  ₹25,000    manual  2026-12-11 17:21:33
+2   buy   bitcoin   0.00118507  ₹6,000     manual  2026-12-11 17:21:33
+6   buy   solana    0.20772746  ₹2,500     algo    2026-12-11 17:22:53
+7   sell  solana    0.36352306  ₹4,465.52  algo    2026-12-11 17:22:53
+...
+
+=== Audit: stored balance vs derived from ledger ===
+user         stored_balance  derived_from_ledger  match
+----------   --------------  -------------------  -----
+Demo Trader  ₹18,365.52      ₹18,365.52           MATCH
+That audit table is a killer viva moment — it proves the stored balance always equals what the ledger says, computed live with SQL.
+
+
