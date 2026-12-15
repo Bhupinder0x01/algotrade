@@ -70,7 +70,9 @@ export function AuthProvider({ children }) {
   async function buyCrypto(coin, amountInr, source = 'manual') {
     if (!user) throw new Error('You must be logged in.');
     const result = await buyCoin(coin, amountInr, source);
-    setUser(result.user);
+    // Trade endpoints return the user fields flat at the top level
+    // ({ ...user, holdings, coinAmount }) with no nested `user` key.
+    setUser(result.user ?? result);
     return result;
   }
 
@@ -78,7 +80,7 @@ export function AuthProvider({ children }) {
   async function sellCrypto(coin, amountInr, source = 'manual') {
     if (!user) throw new Error('You must be logged in.');
     const result = await sellCoinByInr(coin, amountInr, source);
-    setUser(result.user);
+    setUser(result.user ?? result);
     return result;
   }
 
@@ -86,14 +88,14 @@ export function AuthProvider({ children }) {
   async function sellCryptoUnits(coin, units, source = 'manual') {
     if (!user) throw new Error('You must be logged in.');
     const result = await sellCoinUnits(coin, units, source);
-    setUser(result.user);
+    setUser(result.user ?? result);
     return result;
   }
 
   async function swapAsset({ fromCoin, toCoin, fromAmount }) {
     if (!user) throw new Error('You must be logged in.');
     const result = await swapCoin({ fromCoin, toCoin, fromAmount });
-    setUser(result.user);
+    setUser(result.user ?? result);
     return result;
   }
 
