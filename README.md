@@ -7,6 +7,7 @@ A premium algorithmic crypto trading dashboard with an Express + SQLite backend.
 
 
 
+
 ## Features
 
 - **Live Market Data**: Real-time cryptocurrency prices from CoinGecko via a server-side cached proxy (30 s cache, timeout + retry + 429 handling)
