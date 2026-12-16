@@ -1,6 +1,11 @@
 # AlgoTrade
 
 A premium algorithmic crypto trading dashboard with an Express + SQLite backend.
+<p align="center">
+  <img src="https://i.ibb.co/5WkrzpP2/banner.png" alt="AlgoTrade — Algorithmic Crypto Trading Dashboard" width="100%" />
+</p>
+
+
 
 ## Features
 
