@@ -2,7 +2,7 @@
 
 A premium algorithmic crypto trading dashboard with an Express + SQLite backend.
 <p align="center">
-  <img src="https://i.ibb.co/5WkrzpP2/banner.png" alt="AlgoTrade — Algorithmic Crypto Trading Dashboard" width="100%" />
+  <img src="https://ik.imagekit.io/nyhyv56axt/AlgoTrade%20Fintech%20Trading%20Dashboard.png" alt="AlgoTrade — Algorithmic Crypto Trading Dashboard" width="100%" />
 </p>
 
 
